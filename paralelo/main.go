@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"math/rand"
 	"os"
+	"time"
 
 	mpi "github.com/mvneves/gompi"
 )
@@ -13,9 +14,10 @@ import (
 const semente = 42
 
 const (
-	tagB      = 0
-	tagBlocoA = 1
-	tagBlocoC = 2
+	tagB            = 0
+	tagBlocoA       = 1
+	tagBlocoC       = 2
+	tagTempoCalculo = 3
 )
 
 func main() {
@@ -41,17 +43,19 @@ func main() {
 	var A, B, C, blocoA []float64
 
 	if rank == 0 {
+		inicioTotal := time.Now()
 		A, B = geraMatrizes(*n)
-		C = make([]float64, (*n)*(*n))
+		tempoGeracao := time.Since(inicioTotal)
+
 		quantidadeWorkers := size - 1
 		linhasPorWorker := *n / quantidadeWorkers
+
+		inicioDistribuicao := time.Now()
 
 		for destino := 1; destino < size; destino++ {
 			worker := destino - 1
 			inicioLinha := worker * linhasPorWorker
 			fimLinha := inicioLinha + linhasPorWorker
-
-			// O último processo recebe também o resto da divisão.
 			if destino == size-1 {
 				fimLinha = *n
 			}
@@ -59,6 +63,16 @@ func main() {
 			comm.Send(B, destino, tagB)
 			comm.Send(A[inicioLinha*(*n):fimLinha*(*n)], destino, tagBlocoA)
 		}
+		comm.Barrier()
+		tempoDistribuicao := time.Since(inicioDistribuicao)
+
+		inicioCalculo := time.Now()
+		comm.Barrier()
+		tempoCalculo := time.Since(inicioCalculo)
+
+		inicioColeta := time.Now()
+		C = make([]float64, (*n)*(*n))
+		temposCalculo := make([]float64, size)
 
 		for origem := 1; origem < size; origem++ {
 			worker := origem - 1
@@ -68,20 +82,42 @@ func main() {
 				fimLinha = *n
 			}
 
+			tempoRecebido := make([]float64, 1)
+			comm.Recv(tempoRecebido, origem, tagTempoCalculo)
+			temposCalculo[origem] = tempoRecebido[0]
+
 			comm.Recv(C[inicioLinha*(*n):fimLinha*(*n)], origem, tagBlocoC)
 		}
 
+		tempoColeta := time.Since(inicioColeta)
+		tempoTotal := time.Since(inicioTotal)
+
+		fmt.Printf("Tempo de geração:      %.3f s\n", tempoGeracao.Seconds())
+		fmt.Printf("Tempo de distribuição:  %.3f s\n", tempoDistribuicao.Seconds())
+		fmt.Printf("Tempo de cálculo:       %.3f s\n", tempoCalculo.Seconds())
+		fmt.Printf("Tempo de coleta:        %.3f s\n", tempoColeta.Seconds())
+		fmt.Printf("Tempo total:            %.3f s\n", tempoTotal.Seconds())
+		fmt.Println("Tempos de cálculo por processo:")
+		fmt.Println("  Rank 0: 0.000 s (coordenador)")
+		for processo := 1; processo < size; processo++ {
+			fmt.Printf("  Rank %d: %.3f s\n", processo, temposCalculo[processo])
+		}
 		verifica(C, *n)
 
 	} else {
 		comm.Recv(&B, 0, tagB)
 		comm.Recv(&blocoA, 0, tagBlocoA)
+		comm.Barrier()
 
+		inicioCalculo := time.Now()
 		blocoC := make([]float64, len(blocoA))
 		multiplica(blocoA, B, blocoC, *n)
+		tempoCalculo := time.Since(inicioCalculo)
+		comm.Barrier()
+
+		comm.Send([]float64{tempoCalculo.Seconds()}, 0, tagTempoCalculo)
 		comm.Send(blocoC, 0, tagBlocoC)
 	}
-
 }
 
 // geraMatrizes devolve as matrizes A e B, de dimensão n×n, guardadas em
