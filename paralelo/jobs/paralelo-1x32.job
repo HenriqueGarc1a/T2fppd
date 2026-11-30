@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH --export=ALL
+#SBATCH -J paralelo-1x32
+#SBATCH -N 1
+#SBATCH -n 16
+#SBATCH --ntasks-per-node=16
+#SBATCH --exclusive
+#SBATCH --no-requeue
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+set -euo pipefail
+cd "$SLURM_SUBMIT_DIR"
+
+echo "Início:     $(date)"
+echo "Job:        $SLURM_JOB_ID"
+echo "Nós:        $SLURM_JOB_NODELIST"
+echo "Configuração: 1 x 32 (32 processos, oversubscription)"
+
+for repeticao in $(seq 1 10); do
+  echo "== Repetição $repeticao"
+  mpirun --oversubscribe -np 32 ./paralelo -n 5000
+done
+
+echo "Fim:        $(date)"

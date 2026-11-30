@@ -1,0 +1,25 @@
+#!/bin/bash
+#SBATCH --export=ALL
+#SBATCH -J paralelo-1x8
+#SBATCH -N 1
+#SBATCH -n 8
+#SBATCH --ntasks-per-node=8
+#SBATCH --exclusive
+#SBATCH --no-requeue
+#SBATCH -t 01:00:00
+#SBATCH -o %x.%j.out
+
+set -euo pipefail
+cd "$SLURM_SUBMIT_DIR"
+
+echo "Início:     $(date)"
+echo "Job:        $SLURM_JOB_ID"
+echo "Nós:        $SLURM_JOB_NODELIST"
+echo "Configuração: 1 x 8 (8 processos)"
+
+for repeticao in $(seq 1 10); do
+  echo "== Repetição $repeticao"
+  mpirun -np 8 ./paralelo -n 5000
+done
+
+echo "Fim:        $(date)"
