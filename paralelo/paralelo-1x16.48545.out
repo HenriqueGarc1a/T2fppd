@@ -1,0 +1,455 @@
+Início:     Sun Nov 29 22:56:11 -03 2026
+Job:        48545
+Nós:        atlantica16
+Configuração: 1 x 16 (16 processos)
+== Repetição 1
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=6
+Tempo de geração:      1.021 s
+Tempo de distribuição:  4.039 s
+Tempo de cálculo:       73.502 s
+Tempo de coleta:        0.361 s
+Tempo total:            78.923 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 73.309 s
+  Rank 2: 72.872 s
+  Rank 3: 54.669 s
+  Rank 4: 61.633 s
+  Rank 5: 55.821 s
+  Rank 6: 58.070 s
+  Rank 7: 60.209 s
+  Rank 8: 73.485 s
+  Rank 9: 73.360 s
+  Rank 10: 61.887 s
+  Rank 11: 73.463 s
+  Rank 12: 73.502 s
+  Rank 13: 73.219 s
+  Rank 14: 73.141 s
+  Rank 15: 60.652 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=10
+Tempo de geração:      1.057 s
+Tempo de distribuição:  4.125 s
+Tempo de cálculo:       70.906 s
+Tempo de coleta:        0.237 s
+Tempo total:            76.325 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 60.260 s
+  Rank 2: 67.971 s
+  Rank 3: 64.702 s
+  Rank 4: 70.303 s
+  Rank 5: 68.201 s
+  Rank 6: 69.248 s
+  Rank 7: 67.729 s
+  Rank 8: 63.705 s
+  Rank 9: 64.734 s
+  Rank 10: 70.906 s
+  Rank 11: 64.127 s
+  Rank 12: 57.018 s
+  Rank 13: 65.432 s
+  Rank 14: 69.922 s
+  Rank 15: 70.790 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=3
+Tempo de geração:      1.068 s
+Tempo de distribuição:  4.134 s
+Tempo de cálculo:       72.598 s
+Tempo de coleta:        0.310 s
+Tempo total:            78.110 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 61.622 s
+  Rank 2: 72.516 s
+  Rank 3: 72.239 s
+  Rank 4: 71.990 s
+  Rank 5: 61.401 s
+  Rank 6: 72.598 s
+  Rank 7: 60.511 s
+  Rank 8: 72.353 s
+  Rank 9: 62.508 s
+  Rank 10: 54.408 s
+  Rank 11: 71.911 s
+  Rank 12: 72.178 s
+  Rank 13: 60.103 s
+  Rank 14: 71.835 s
+  Rank 15: 61.746 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=9
+Tempo de geração:      1.061 s
+Tempo de distribuição:  4.149 s
+Tempo de cálculo:       74.494 s
+Tempo de coleta:        0.304 s
+Tempo total:            80.008 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 74.087 s
+  Rank 2: 74.092 s
+  Rank 3: 59.884 s
+  Rank 4: 59.293 s
+  Rank 5: 74.319 s
+  Rank 6: 44.610 s
+  Rank 7: 74.432 s
+  Rank 8: 61.719 s
+  Rank 9: 73.094 s
+  Rank 10: 73.281 s
+  Rank 11: 74.138 s
+  Rank 12: 58.954 s
+  Rank 13: 56.085 s
+  Rank 14: 59.674 s
+  Rank 15: 74.494 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=12
+Tempo de geração:      1.056 s
+Tempo de distribuição:  4.135 s
+Tempo de cálculo:       72.587 s
+Tempo de coleta:        0.304 s
+Tempo total:            78.082 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 72.434 s
+  Rank 2: 62.083 s
+  Rank 3: 72.418 s
+  Rank 4: 56.507 s
+  Rank 5: 61.772 s
+  Rank 6: 72.587 s
+  Rank 7: 61.165 s
+  Rank 8: 62.383 s
+  Rank 9: 53.083 s
+  Rank 10: 71.658 s
+  Rank 11: 72.494 s
+  Rank 12: 72.298 s
+  Rank 13: 72.533 s
+  Rank 14: 71.952 s
+  Rank 15: 58.503 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=4
+Tempo de geração:      1.043 s
+Tempo de distribuição:  3.842 s
+Tempo de cálculo:       72.468 s
+Tempo de coleta:        0.321 s
+Tempo total:            77.675 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 61.720 s
+  Rank 2: 72.468 s
+  Rank 3: 59.610 s
+  Rank 4: 72.443 s
+  Rank 5: 61.902 s
+  Rank 6: 62.851 s
+  Rank 7: 71.829 s
+  Rank 8: 62.920 s
+  Rank 9: 71.944 s
+  Rank 10: 62.696 s
+  Rank 11: 72.054 s
+  Rank 12: 71.961 s
+  Rank 13: 60.531 s
+  Rank 14: 71.663 s
+  Rank 15: 72.458 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=8
+Tempo de geração:      1.053 s
+Tempo de distribuição:  4.147 s
+Tempo de cálculo:       73.372 s
+Tempo de coleta:        0.259 s
+Tempo total:            78.832 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 61.357 s
+  Rank 2: 73.133 s
+  Rank 3: 59.716 s
+  Rank 4: 55.267 s
+  Rank 5: 61.984 s
+  Rank 6: 61.497 s
+  Rank 7: 73.191 s
+  Rank 8: 72.850 s
+  Rank 9: 72.186 s
+  Rank 10: 73.077 s
+  Rank 11: 72.780 s
+  Rank 12: 55.643 s
+  Rank 13: 73.372 s
+  Rank 14: 59.439 s
+  Rank 15: 72.978 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=4
+Tempo de geração:      1.058 s
+Tempo de distribuição:  4.167 s
+Tempo de cálculo:       71.042 s
+Tempo de coleta:        0.221 s
+Tempo total:            76.487 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 69.133 s
+  Rank 2: 65.472 s
+  Rank 3: 64.595 s
+  Rank 4: 69.371 s
+  Rank 5: 62.285 s
+  Rank 6: 70.529 s
+  Rank 7: 70.805 s
+  Rank 8: 62.784 s
+  Rank 9: 64.473 s
+  Rank 10: 71.042 s
+  Rank 11: 64.393 s
+  Rank 12: 63.682 s
+  Rank 13: 69.866 s
+  Rank 14: 70.899 s
+  Rank 15: 62.690 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=9
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=5
+Tempo de geração:      1.055 s
+Tempo de distribuição:  4.082 s
+Tempo de cálculo:       70.464 s
+Tempo de coleta:        0.317 s
+Tempo total:            75.916 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 70.370 s
+  Rank 2: 63.906 s
+  Rank 3: 64.750 s
+  Rank 4: 70.463 s
+  Rank 5: 62.937 s
+  Rank 6: 60.275 s
+  Rank 7: 63.889 s
+  Rank 8: 67.457 s
+  Rank 9: 69.293 s
+  Rank 10: 67.230 s
+  Rank 11: 69.100 s
+  Rank 12: 70.130 s
+  Rank 13: 69.963 s
+  Rank 14: 65.006 s
+  Rank 15: 59.075 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralela: N=5000, host=atlantica16, rank=0
+Paralela: N=5000, host=atlantica16, rank=1
+Paralela: N=5000, host=atlantica16, rank=2
+Paralela: N=5000, host=atlantica16, rank=3
+Paralela: N=5000, host=atlantica16, rank=4
+Paralela: N=5000, host=atlantica16, rank=5
+Paralela: N=5000, host=atlantica16, rank=6
+Paralela: N=5000, host=atlantica16, rank=7
+Paralela: N=5000, host=atlantica16, rank=8
+Paralela: N=5000, host=atlantica16, rank=10
+Paralela: N=5000, host=atlantica16, rank=11
+Paralela: N=5000, host=atlantica16, rank=12
+Paralela: N=5000, host=atlantica16, rank=13
+Paralela: N=5000, host=atlantica16, rank=14
+Paralela: N=5000, host=atlantica16, rank=15
+Paralela: N=5000, host=atlantica16, rank=9
+Tempo de geração:      1.043 s
+Tempo de distribuição:  4.183 s
+Tempo de cálculo:       73.338 s
+Tempo de coleta:        0.179 s
+Tempo total:            78.744 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 61.875 s
+  Rank 2: 73.049 s
+  Rank 3: 73.023 s
+  Rank 4: 72.869 s
+  Rank 5: 60.962 s
+  Rank 6: 73.338 s
+  Rank 7: 72.908 s
+  Rank 8: 57.592 s
+  Rank 9: 72.448 s
+  Rank 10: 62.070 s
+  Rank 11: 72.544 s
+  Rank 12: 60.486 s
+  Rank 13: 72.878 s
+  Rank 14: 61.422 s
+  Rank 15: 59.244 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:        Sun Nov 29 23:09:14 -03 2026

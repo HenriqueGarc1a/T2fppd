@@ -1,0 +1,7 @@
+Sun Nov 29 23:15:27 -03 2026
+Job: 48556
+Nós: atlantica[14-15]
+host=atlantica14 pid=670365 rank=1 size=4
+host=atlantica15 pid=859531 rank=2 size=4
+host=atlantica15 pid=859532 rank=3 size=4
+host=atlantica14 pid=670364 rank=0 size=4

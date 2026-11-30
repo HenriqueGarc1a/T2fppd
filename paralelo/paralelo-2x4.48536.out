@@ -1,0 +1,295 @@
+Início:     Sun Nov 29 22:43:03 -03 2026
+Job:        48536
+Nós:        atlantica[14-15]
+Configuração: 2 x 4 (8 processos)
+== Repetição 1
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=7
+Tempo de geração:      0.637 s
+Tempo de distribuição:  3.116 s
+Tempo de cálculo:       38.476 s
+Tempo de coleta:        0.383 s
+Tempo total:            42.612 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.476 s
+  Rank 2: 24.020 s
+  Rank 3: 38.338 s
+  Rank 4: 27.316 s
+  Rank 5: 27.098 s
+  Rank 6: 27.214 s
+  Rank 7: 27.304 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 2
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=7
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=6
+Tempo de geração:      0.638 s
+Tempo de distribuição:  3.112 s
+Tempo de cálculo:       38.723 s
+Tempo de coleta:        0.403 s
+Tempo total:            42.876 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.723 s
+  Rank 2: 24.294 s
+  Rank 3: 38.673 s
+  Rank 4: 27.207 s
+  Rank 5: 27.115 s
+  Rank 6: 27.479 s
+  Rank 7: 27.227 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 3
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=7
+Tempo de geração:      0.629 s
+Tempo de distribuição:  3.120 s
+Tempo de cálculo:       38.689 s
+Tempo de coleta:        0.396 s
+Tempo total:            42.833 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.689 s
+  Rank 2: 24.269 s
+  Rank 3: 38.543 s
+  Rank 4: 27.234 s
+  Rank 5: 27.231 s
+  Rank 6: 27.312 s
+  Rank 7: 27.107 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 4
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=7
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=4
+Tempo de geração:      0.633 s
+Tempo de distribuição:  3.119 s
+Tempo de cálculo:       38.719 s
+Tempo de coleta:        0.365 s
+Tempo total:            42.836 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.719 s
+  Rank 2: 24.692 s
+  Rank 3: 38.698 s
+  Rank 4: 27.285 s
+  Rank 5: 27.199 s
+  Rank 6: 27.254 s
+  Rank 7: 27.190 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 5
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=7
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Tempo de geração:      0.647 s
+Tempo de distribuição:  3.117 s
+Tempo de cálculo:       38.503 s
+Tempo de coleta:        0.387 s
+Tempo total:            42.654 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.503 s
+  Rank 2: 24.058 s
+  Rank 3: 38.386 s
+  Rank 4: 27.341 s
+  Rank 5: 27.177 s
+  Rank 6: 27.229 s
+  Rank 7: 27.379 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 6
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=7
+Tempo de geração:      0.634 s
+Tempo de distribuição:  3.119 s
+Tempo de cálculo:       38.560 s
+Tempo de coleta:        0.399 s
+Tempo total:            42.712 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.560 s
+  Rank 2: 24.343 s
+  Rank 3: 38.421 s
+  Rank 4: 27.397 s
+  Rank 5: 27.039 s
+  Rank 6: 27.171 s
+  Rank 7: 27.196 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 7
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=7
+Tempo de geração:      0.632 s
+Tempo de distribuição:  3.120 s
+Tempo de cálculo:       38.480 s
+Tempo de coleta:        0.389 s
+Tempo total:            42.622 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.379 s
+  Rank 2: 23.976 s
+  Rank 3: 38.480 s
+  Rank 4: 27.272 s
+  Rank 5: 27.365 s
+  Rank 6: 27.258 s
+  Rank 7: 27.364 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 8
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=7
+Paralela: N=5000, host=atlantica15, rank=6
+Tempo de geração:      0.635 s
+Tempo de distribuição:  3.118 s
+Tempo de cálculo:       38.685 s
+Tempo de coleta:        0.390 s
+Tempo total:            42.829 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.685 s
+  Rank 2: 24.224 s
+  Rank 3: 38.509 s
+  Rank 4: 27.305 s
+  Rank 5: 27.159 s
+  Rank 6: 27.225 s
+  Rank 7: 27.204 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 9
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=7
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=6
+Tempo de geração:      0.656 s
+Tempo de distribuição:  3.133 s
+Tempo de cálculo:       38.750 s
+Tempo de coleta:        0.416 s
+Tempo total:            42.955 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.750 s
+  Rank 2: 24.246 s
+  Rank 3: 38.430 s
+  Rank 4: 27.141 s
+  Rank 5: 27.151 s
+  Rank 6: 27.244 s
+  Rank 7: 27.115 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+== Repetição 10
+Paralela: N=5000, host=atlantica14, rank=0
+Paralela: N=5000, host=atlantica14, rank=2
+Paralela: N=5000, host=atlantica14, rank=1
+Paralela: N=5000, host=atlantica14, rank=3
+Paralela: N=5000, host=atlantica15, rank=6
+Paralela: N=5000, host=atlantica15, rank=4
+Paralela: N=5000, host=atlantica15, rank=5
+Paralela: N=5000, host=atlantica15, rank=7
+Tempo de geração:      0.635 s
+Tempo de distribuição:  3.123 s
+Tempo de cálculo:       38.764 s
+Tempo de coleta:        0.405 s
+Tempo total:            42.926 s
+Tempos de cálculo por processo:
+  Rank 0: 0.000 s (coordenador)
+  Rank 1: 38.764 s
+  Rank 2: 24.259 s
+  Rank 3: 38.599 s
+  Rank 4: 27.547 s
+  Rank 5: 26.955 s
+  Rank 6: 27.070 s
+  Rank 7: 26.962 s
+Verificação:
+  C[0][0]     = 1258.020374730495860
+  C[0][N-1]   = 1241.550055251352887
+  C[N-1][0]   = 1270.113238248784455
+  C[N-1][N-1] = 1249.674561229925530
+  Checksum    = 31248548289.730186462402344
+Fim:        Sun Nov 29 22:50:15 -03 2026
